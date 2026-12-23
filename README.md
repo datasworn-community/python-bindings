@@ -47,7 +47,7 @@ Functional against Pydantic 2.13. Four codegen quirks from `datamodel-code-gener
 
 ### Schema line
 
-`models.py` here was regenerated from **schema line 0.2.0** — the same line the content repos currently ship on `main`. End-to-end validation tests fetch live content on first run and pass against all official rulesets (`classic`, `delve`, `lodestar`, `starforged`, `sundered_isles`) plus community `ancient_wonders` and `fe_runners`.
+`models.py` here was regenerated from **schema line 0.3.0** — the same line the content repos currently ship on `main`. End-to-end validation tests fetch live content on first run and pass against all official rulesets (`classic`, `delve`, `lodestar`, `starforged`, `sundered_isles`) plus community `ancient_wonders` and `fe_runners`.
 
 `ironsmith` and `starsmith` are `xfail`ed against **known content-quality bugs** in the community-content repo (option `[key]` values containing spaces, which don't match the `DictKey` pattern `^[a-z][a-z0-9_]*$`) — not drift, and not fixable on the Python side. Bugs to file against `datasworn-community/community-content`.
 
